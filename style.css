@@ -357,7 +357,19 @@ nav a:hover, nav a.active {
     width: 100%; 
     height: 100%; 
     object-fit: cover;
+    object-position: 0% 100%;
 }
+
+.product-image-bg2 img {
+    object-position: 50% 100%;
+}
+
+
+.product-image-bg-exterier1 img {
+    object-position: 0% 80%;
+    
+}
+
 
 .product-card h3 {
     font-size: 1.3rem;
@@ -650,15 +662,24 @@ nav a:hover, nav a.active {
 }
 
 .color-dot {
-    width: 25px; height: 25px;
+    width: 45px;
+    height: 45px;
     border-radius: 50%;
     cursor: pointer;
-    border: 2px solid transparent;
-    transition: transform 0.2s;
+    border: 2px solid #e2e5e0;
+    transition: transform 0.2s, border-color 0.2s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
 }
 
-.color-dot:hover { transform: scale(1.1); }
-.color-dot.active { border-color: #4a5d4e; transform: scale(1.1); }
+.color-dot:hover { 
+    transform: scale(1.1); 
+
+}
+
+.color-dot.active { 
+    border: 3px solid #4a5d4e;
+    transform: scale(1.12); 
+}
 
 .modal-buy-btn {
     padding: 15px 50px;
@@ -1079,4 +1100,124 @@ footer {
 
 .preorder-form input:focus {
     border-color: #4a5d4e;
+}
+
+/* --- ŘÁDEK S CENOU A TLAČÍTKEM V DETAILU PRODUKTU --- */
+.modal-price-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.modal-price-row .modal-price {
+    margin-bottom: 0; /* Zruší spodní mezeru, aby byla cena přesně na střed tlačítka */
+}
+
+/* --- ÚPRAVA POLÍČKA PRO POČET KUSŮ --- */
+#preorder-qty {
+    width: 110px; /* Zúží políčko, aby nebylo roztažené přes celý formulář */
+    font-size: 1.25rem; /* Zvětší číslici uvnitř políčka */
+    font-weight: bold;
+    color: #4a5d4e;
+    text-align: center;
+    padding: 8px 10px;
+}
+
+/* Zvětší šipky nahoru a dolů uvnitř číselného políčka (Chrome, Edge, Safari) */
+#preorder-qty::-webkit-inner-spin-button,
+#preorder-qty::-webkit-outer-spin-button {
+    opacity: 1;
+    height: 32px;
+    width: 24px;
+    cursor: pointer;
+}
+
+
+/* --- TLAČÍTKO ČÍST VÍCE / ČÍST MÉNĚ U POPISKU --- */
+#modal-description.collapsed {
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* Počet viditelných řádků před rozbalením */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.read-more-btn {
+    background: none;
+    border: none;
+    color: #4a5d4e;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    padding: 0;
+    margin-top: 8px;
+    text-decoration: underline;
+    display: inline-block;
+    transition: color 0.2s;
+}
+
+.read-more-btn:hover {
+    color: #2f3d32;
+}
+
+/* --- PŘICHYCENÍ OBRÁZKU PŘI SKROLOVÁNÍ V DETAILU PRODUKTU --- */
+@media (min-width: 969px) {
+    .modal-image-side {
+        position: sticky;
+        top: 40px; /* Vzdálenost od horního okraje obrazovky při skrolování */
+        align-self: start; /* Nutné, aby se pravý sloupec neroztáhl na celou výšku */
+    }
+}
+
+
+/* --- ZAROVNÁNÍ FORMULÁŘE POD OBRÁZKEM A BARVAMI --- */
+.preorder-box {
+    max-width: 600px; /* Udrží formulář v příjemné šířce */
+    margin-top: 40px;
+}
+
+
+/* --- MOBILNÍ ROZLOŽENÍ BAREV A DRUHÉHO OBRÁZKU --- */
+/* Na počítači nové duplicitní prvky skryjeme */
+.mobile-only {
+    display: none;
+}
+
+@media (max-width: 968px) {
+    /* Na mobilu prvky zobrazíme */
+    .mobile-only {
+        display: block;
+    }
+
+    /* Srovnáme pořadí prvků v detailu na mobilu */
+    .modal-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    /* Hlavní obrázek přesuneme úplně nahoru */
+    .modal-image-side {
+        order: -1;
+        position: static;
+        width: 100%;
+    }
+
+    /* Styl pro druhý (spodní) obrázek nad formulářem */
+    .mobile-bottom-image-wrapper {
+        width: 100%;
+        height: 300px;
+        background-color: #f0f2ee;
+        border-radius: 30px;
+        overflow: hidden;
+        margin-top: 20px;
+    }
+
+    .mobile-bottom-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: opacity 0.2s ease;
+    }
 }
