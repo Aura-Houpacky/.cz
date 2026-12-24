@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt a zakázková výroba houpaček na míru | AURA</title>
+    <meta name="description" content="Máte dotaz k výběru nebo kotvení závěsného křesla? Kontaktujte nás. Rádi vám ušijeme textilní houpačku AURA v barevné kombinaci přesně na míru vašemu interiéru.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SPOLEČNÁ NAVIGACE (Aktivní je Kontakt) -->
+    <header>
+        <a href="index.html" class="logo" style="text-decoration: none;">Aura Houpačky</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="kolekce.html">Kolekce</a></li>
+                <li><a href="udrzitelnost.html">Udržitelnost</a></li>
+                <li><a href="kontakt.html" class="active">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- OBSAH STRÁNKY KONTAKT -->
+    <main id="page-contact" class="page-section container active">
+        <div class="contact-layout">
+            <div class="contact-info">
+                <h1>Napište nám</h1>
+                <p>Máte dotaz k nosnosti, zavěšení do stropu či na trám, nebo si přejete ušít houpačku v kombinaci barev na míru? Rádi vám se vším poradíme.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div><strong>Adresa:</strong> Kutná Hora, Česká republika</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">✉</div>
+                        <div><strong>E-mail:</strong> info@aurahoupacky.cz</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div><strong>Telefon:</strong> +420 777 123 456</div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <!-- FUNKČNÍ FORMULÁŘ PŘES FORMSPREE -->
+                <form class="contact-form" action="https://formspree.io" method="POST">
+                    <div class="form-group">
+                        <label for="name">Jméno a příjmení</label>
+                        <input type="text" id="name" name="Jmeno" required placeholder="Jan Novák">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mailová adresa</label>
+                        <input type="email" id="email" name="_replyto" required placeholder="jan.novak@email.cz">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Vaše zpráva</label>
+                        <textarea id="message" name="Zprava" rows="5" required placeholder="Jak vám můžeme pomoci?"></textarea>
+                    </div>
+                    <button type="submit" class="buy-button" style="padding: 12px 30px; border-radius: 15px;">Odeslat zprávu</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AURA Houpačky. Všechna práva vyhrazena. | Vyrobeno s láskou k čistému designu.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

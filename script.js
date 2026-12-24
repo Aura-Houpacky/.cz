@@ -27,32 +27,32 @@ const productColors = {
         { color: "Tmavě hnědá", swatch: "img/Backus/vzorniky/zelena.jpg", img: "img/Backus/houpacky/zelena.jpg" }
     ],
     "Sanna": [
-        { color: "Bílobéžová", swatch: "img/sanna/latka-sametova.jpg", img: "img/sanna/sanna-bilobezova.jpg" },
-        { color: "Červenovínová", swatch: "img/sanna/latka-cervena.jpg", img: "img/sanna/sanna-cervenovinova.jpg" },
-        { color: "Hnědobéžová", swatch: "img/sanna/latka-hneda.jpg", img: "img/sanna/sanna-hnedobezova.jpg" },
-        { color: "Šedobílá", swatch: "img/sanna/latka-sedobila.jpg", img: "img/sanna/sanna-sedobila.jpg" }
+        { color: "Bílobéžová", swatch: "img/sanna/vzorniky/latka-sametova.jpg", img: "img/sanna/houpacky/zavesne-kreslo-bilo-bezova.jpg" },
+        { color: "Červenovínová", swatch: "img/sanna/vzorniky/latka-cervena.jpg", img: "img/sanna/houpacky/zavesne-kreslo-cerveno-vinova.jpg" },
+        { color: "Hnědobéžová", swatch: "img/sanna/vzorniky/latka-hneda.jpg", img: "img/sanna/houpacky/zavesne-kreslo-hnedo-bezova.jpg" },
+        { color: "Šedobílá", swatch: "img/sanna/vzorniky/latka-sedobila.jpg", img: "img/sanna/houpacky/zavesne-kreslo-sedo-bila.jpg" }
     ],
     "Hexagon": [
-        { color: "Béžová", swatch: "img/hexagon/vzorniky/béžová_1.jpg", img: "img/hexagon/houpacky/béžová.jpg" },
-        { color: "Modrá", swatch: "img/hexagon/vzorniky/modrá_1.jpg", img: "img/hexagon/houpacky/modrá.jpg" },
-        { color: "Nebesky modrá", swatch: "img/hexagon/vzorniky/nebesky modrá_1.jpg", img: "img/hexagon/houpacky/nebesky modrá.jpg" },
-        { color: "Tmavě červená", swatch: "img/hexagon/vzorniky/světle červená.jpg", img: "img/hexagon/houpacky/tmavě červená.jpg" },
-        { color: "Tmavě šedá", swatch: "img/hexagon/vzorniky/tmavě šedá_1.jpg", img: "img/hexagon/houpacky/tmavě šedá.jpg" },
-        { color: "Zelená", swatch: "img/hexagon/vzorniky/zelená_1.jpg", img: "img/hexagon/houpacky/zelená.jpg" },
-        { color: "Černá", swatch: "img/hexagon/vzorniky/černá_1.jpg", img: "img/hexagon/houpacky/černá.jpg" },
-        { color: "Červená", swatch: "img/hexagon/vzorniky/červená_1.jpg", img: "img/hexagon/houpacky/červená.jpg" },
-        { color: "Šedá", swatch: "img/hexagon/vzorniky/šedá_1.jpg", img: "img/hexagon/houpacky/šedá.jpg" }
+        { color: "Béžová", swatch: "img/hexagon/vzorniky/bezova.jpg", img: "img/hexagon/houpacky/houpacka-bezova.jpg" },
+        { color: "Modrá", swatch: "img/hexagon/vzorniky/modra.jpg", img: "img/hexagon/houpacky/houpacka-modra.jpg" },
+        { color: "Nebesky modrá", swatch: "img/hexagon/vzorniky/svetle-modra.jpg", img: "img/hexagon/houpacky/houpacka-svetle-modra.jpg" },
+        { color: "Tmavě červená", swatch: "img/hexagon/vzorniky/svetle-cervena.jpg", img: "img/hexagon/houpacky/houpacka-tmave-cervena.jpg" },
+        { color: "Tmavě šedá", swatch: "img/hexagon/vzorniky/tmave-seda.jpg", img: "img/hexagon/houpacky/houpacka-tmave-seda.jpg" },
+        { color: "Zelená", swatch: "img/hexagon/vzorniky/tmave-zelena.jpg", img: "img/hexagon/houpacky/houpacka-tmave-zelena.jpg" },
+        { color: "Černá", swatch: "img/hexagon/vzorniky/cerna.jpg", img: "img/hexagon/houpacky/houpacka-cerna.jpg" },
+        { color: "Červená", swatch: "img/hexagon/vzorniky/cervena.jpg", img: "img/hexagon/houpacky/houpacka-cervena.jpg" },
+        { color: "Šedá", swatch: "img/hexagon/vzorniky/seda.jpg", img: "img/hexagon/houpacky/houpacka-seda.jpg" }
     ],
-        "Alex": [
-        { color: "Květiny na světlém podkladu", swatch: "img/alex/vzorniky/5 - Květiny na světlém podkladu_1.jpg", img: "img/alex/houpacky/5 - Květiny na světlém podkladu.jpg" },
-        { color: "Mandaly na tmavém podkladu", swatch: "img/alex/vzorniky/9 - Mandaly na tmavém podkladu_1.jpg", img: "img/alex/houpacky/9 - Mandaly na tmavém podkladu.jpg" },
-        { color: "Léčivé bodláky", swatch: "img/alex/vzorniky/10 - Léčivé bodláky_1.jpg", img: "img/alex/houpacky/10 - Léčivé bodláky.jpg" },
-        { color: "Lístky", swatch: "img/alex/vzorniky/17 - Lístky.jpg", img: "img/alex/houpacky/17 -Lístky.jpg" },
-        { color: "Větvičky a eukalyptus", swatch: "img/alex/vzorniky/18 - větvičky a eukalyptus.jpg", img: "img/alex/houpacky/18 -větvičky a eukalyptus.jpg" },
-        { color: "Kvítka na tmavé", swatch: "img/alex/vzorniky/19 - kvítka na tmavé_1.jpg", img: "img/alex/houpacky/19 - kvítka na tmavé.jpg" }
+    "Alex": [
+        { color: "Květiny na světlém podkladu", swatch: "img/alex/vzorniky/5 - Květiny na světlém podkladu_1.jpg", img: "img/alex/houpacky/zavesne-kreslo-svetly-podklad.jpg" },
+        { color: "Mandaly na tmavém podkladu", swatch: "img/alex/vzorniky/9 - Mandaly na tmavém podkladu_1.jpg", img: "img/alex/houpacky/zavesne-kreslo-cerny-podklad.jpg" },
+        { color: "Léčivé bodláky", swatch: "img/alex/vzorniky/10 - Léčivé bodláky_1.jpg", img: "img/alex/houpacky/zavesne-kreslo-bodlaky.jpg" },
+        { color: "Lístky", swatch: "img/alex/vzorniky/17 - Lístky.jpg", img: "img/alex/houpacky/zavesne-kreslo-listky.jpg" },
+        { color: "Větvičky a eukalyptus", swatch: "img/alex/vzorniky/18 - větvičky a eukalyptus.jpg", img: "img/alex/houpacky/zavesne-kreslo-vetvicky.jpg" },
+        { color: "Kvítka na tmavé", swatch: "img/alex/vzorniky/19 - kvítka na tmavé_1.jpg", img: "img/alex/houpacky/zavesne-kreslo-tmavy-podklad.jpg" }
     ]
-
 };
+
 
 
 

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poctivá česká výroba a kvalitní materiály | AURA Houpačky</title>
+    <meta name="description" content="Zjistěte více o ruční výrobě závěsných křesel AURA. Používáme certifikované čalounické látky (OEKO-TEX), masivní tvrdé dřevo a dbáme na maximální bezpečnost i dlouhou životnost.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Vynucení původního vzhledu přímo pro tuto stránku */
+        body {
+            background-color: #f7f6f2;
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            font-size: 2.2rem;
+            color: #4a5d4e;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 40px;
+        }
+        .sustainability-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            margin-top: 20px;
+        }
+        .sustainability-text h2 {
+            font-size: 1.8rem;
+            color: #4a5d4e;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        .sustainability-text p {
+            margin-bottom: 15px;
+            color: #555;
+            line-height: 1.6;
+        }
+        .sustainability-image {
+            border: 20px solid #d1d7cd;
+            border-radius: 100px 40px 100px 40px;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            height: 450px;
+        }
+        .sustainability-image img {
+            width: 100%;
+            height: 100%;
+            border-radius: 60px 20px 60px 20px;
+            object-fit: cover;
+        }
+        @media (max-width: 968px) {
+            .sustainability-layout {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .sustainability-image {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SPOLEČNÁ NAVIGACE -->
+    <header>
+        <a href="index.html" class="logo" style="text-decoration: none;">Aura Houpačky</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="kolekce.html">Kolekce</a></li>
+                <li><a href="udrzitelnost.html" class="active">Udržitelnost</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- OBSAH STRÁNKY UDRŽITELNOST -->
+    <main class="container">
+        <h1 class="section-title">Kvalita, materiály a udržitelná výroba</h1>
+        <p class="section-subtitle">Jak vznikají křesla, která respektují přírodu i vaše pohodlí.</p>
+        
+        <div class="sustainability-layout">
+            <div class="sustainability-text">
+                <h2>Látky, které dýchají</h2>
+                <p>Naše závěsná křesla šijeme výhradně z certifikovaných a recyklovaných materiálů, které mají minimální ekologickou stopu, ale maximální odolnost proti oděru a zašpinění.</p>
+                
+                <h2>Ručně opracované dřevo</h2>
+                <p>Každá rozpěrná tyč je originál. Využíváme dřevo z lokálních, udržitelně obhospodařovaných lesů s certifikací FSC.</p>
+
+                <h2>Etická lokální výroba</h2>
+                <p>Neprodukujeme věci na běžícím pásu na druhém konci světa. Celý proces od návrhu provádíme lokálně za férových podmínek.</p>
+            </div>
+            
+            <div class="sustainability-image">
+                <img src="img/7.jpg" alt="Přírodní materiály">
+            </div>
+        </div>
+    </main>
+
+    <footer style="text-align: center; padding: 40px; margin-top: 60px; border-top: 1px solid #e2e5e0; color: #888;">
+        <p>&copy; 2026 AURA Houpačky. Všechna práva vyhrazena. | Vyrobeno s láskou k čistému designu.</p>
+    </footer>
+
+</body>
+</html>

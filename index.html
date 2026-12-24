@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-<!-- GOOGLE ANALITICS -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PF99W4HP"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
-
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <!-- Hlavní SEO tagy -->
+    <title>Závěsná křesla a houpačky do bytu i na zahradu | AURA Houpačky</title>
+    <meta name="description" content="Objevte pohodlné závěsné křeslo a stylové houpačky pro děti i dospělé. Kvalitní látky, různé vzory a barevná provedení (Sanna, Hexagon, Backus).">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://vas-web.cz">
+
+    <!-- Open Graph pro sdílení na Facebooku a sítích -->
+    <meta property="og:title" content="Závěsná křesla a houpačky | Název vašeho webu">
+    <meta property="og:description" content="Stylové houpačky a závěsná křesla na míru. Vyberte si svůj vzor a barvu.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vas-web.cz">
+    <meta property="og:image" content="https://vas-web.cz">
+
+    <!-- Strukturovaná data pro Google (Schema.org) -->
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Název vašeho webu",
+        "description": "Výroba a prodej závěsných křesel a interiérových i zahradních houpaček.",
+        "url": "https://vas-web.cz"
+        }
+    </script>
     
-    <!-- SEO OPTIMALIZACE PRO VYHLEDÁVAČE -->
-    <title>AURA Závěsné Houpačky | Ručně vyráběná křesla pro domov a zahradu</title>
-    <meta name="description" content="Hledáte dokonalou relaxaci? AURA designové závěsné houpačky a křesla jsou vyráběny ručně z udržitelných materiálů. Objevte čisté pohodlí ještě dnes.">
-    <meta name="keywords" content="houpačka, závěsné křeslo, zahradní houpačka, designové houpačky, houpací křeslo, ručně vyráběné houpačky, Aura houpačky">
     
     <!-- Hlavní nadpisy pro vyhledávací roboty -->
     <meta name="robots" content="index, follow">
@@ -29,13 +40,13 @@
 
 
     <header>
-        <div class="logo" onclick="navigateTo('home')">Aura Houpačky</div>
+        <a class="logo">Aura Houpačky</a>
         <nav>
             <ul>
-                <li><a id="nav-home" class="active" onclick="navigateTo('home')">Domů</a></li>
-                <li><a id="nav-collection" onclick="navigateTo('collection')">Kolekce</a></li>
-                <li><a id="nav-sustainability" onclick="navigateTo('sustainability')">Udržitelnost</a></li>
-                <li><a id="nav-contact" onclick="navigateTo('contact')">Kontakt</a></li>
+                <li><a id="nav-home" class="active">Domů</a></li>
+                <li><a id="nav-collection" href="kolekce.html">Kolekce</a></li>
+                <li><a id="nav-sustainability" href="udrzitelnost.html">Udržitelnost</a></li>
+                <li><a id="nav-contact" href="kontakt.html">Kontakt</a></li>
             </ul>
         </nav>
     </header>
@@ -46,11 +57,11 @@
         <div class="hero-container">
             <section class="main-banner">
                 <div class="hero-text">
-                    <h1>Závěsné houpačky Aura</h1>
+                    <h1>Závěsná křesla a houpačky AURA</h1>
                     <h2>Proč Kupovat zrovna<br> u nás</h2>
                     <p>Udržitelné & Komfortní Závěsné Křesla pro Váš Domov</p>
                 </div>
-                <a class="cta-button" onclick="navigateTo('collection')">Prohlédnout kolekci</a>
+                <a class="cta-button" href="kolekce.html">Prohlédnout kolekci</a>
                 <div class="main-image-wrapper">
                     <img src="img/7.jpg" alt="Béžová houpačka" class="main-image">
                 </div>
@@ -119,7 +130,7 @@
             <div class="products-grid">
                 <div class="product-card" data-price="15000">
                     <div class="product-image-bg">
-                        <img src="img/Backus/houpacky/rezava.jpg" alt="Závěsná textilní houpačka do bytu, Závěsné houpací křeslo z látky Backus, Látková houpačka s polštářem a dřevěnou rozpěrou">
+                        <img src="img/Backus/houpacky/rezava.jpg" alt="Závěsné houpací křeslo Backus s polštářem a dřevěnou rozpěrou – látková houpačka do bytu">
                     </div>
                     <h3>Backus</h3>
                     <div class="product-price">15000 Kč</div>
@@ -129,7 +140,7 @@
                 <!-- 2. Houpačka -->
                 <div class="product-card" data-price="13000">
                     <div class="product-image-bg product-image-bg2">
-                        <img src="img/sanna/sanna-cervenovinova.jpg" alt="Aura Moss">
+                        <img src="img/sanna/houpacky/zavesne-kreslo-cerveno-vinova.jpg" alt="Závěsné křeslo a látková houpačka Sanna – detail čalounické látky">
                     </div>
                     <h3>Sanna</h3>
                     <div class="product-price">13000 Kč</div>
@@ -139,7 +150,7 @@
                 <!-- 3. Houpačka -->
                 <div class="product-card" data-price="19000">
                     <div class="product-image-bg">
-                        <img src="img/hexagon/houpacky/béžová.jpg" alt="Prošívaná závěsná textilní houpačka se vzorem hexagonů, Sametové závěsné houpací křeslo do bytu, Látková prošívaná houpačka s polštářem a rozpěrou">
+                        <img src="img/hexagon/houpacky/houpacka-modra.jpg" alt="Prošívané sametové závěsné křeslo Hexagon s polštářem – textilní houpačka do bytu">
                     </div>
                     <h3>Hexagon</h3>
                     <div class="product-price">19000 Kč</div>
@@ -149,8 +160,8 @@
                 <!-- DRUHÁ ŘADA (Nové karty) -->
                 <!-- 4. Houpačka -->
                 <div class="product-card" data-price="17000">
-                    <div class="product-image-bg">
-                        <img src="img/2.jpg" alt="Aura Sky"> <!-- Uprav si název obrázku -->
+                    <div class="product-image-bg product-image-bg2">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Sky"> <!-- Uprav si název obrázku -->
                     </div>
                     <h3>Aura Sky (Světle modrá)</h3>
                     <div class="product-price">17000 Kč</div>
@@ -159,8 +170,8 @@
 
                 <!-- 5. Houpačka -->
                 <div class="product-card" data-price="11000">
-                    <div class="product-image-bg">
-                        <img src="img/7.jpg" alt="Aura Stone"> <!-- Uprav si název obrázku -->
+                    <div class="product-image-bg product-image-bg2">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Stone"> <!-- Uprav si název obrázku -->
                     </div>
                     <h3>Aura Stone (Šedá)</h3>
                     <div class="product-price">11000 Kč</div>
@@ -169,8 +180,8 @@
 
                 <!-- 6. Houpačka -->
                 <div class="product-card" data-price="13000">
-                    <div class="product-image-bg">
-                        <img src="img/8.jpg" alt="Aura Night"> <!-- Uprav si název obrázku -->
+                    <div class="product-image-bg product-image-bg2">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Night"> <!-- Uprav si název obrázku -->
                     </div>
                     <h3>Aura Night (Antracit)</h3>
                     <div class="product-price">13000 Kč</div>
@@ -180,8 +191,8 @@
                 <!-- TŘETÍ ŘADA (Nové karty) -->
                 <!-- 7. Houpačka -->
                 <div class="product-card" data-price="14000">
-                    <div class="product-image-bg">
-                        <img src="img/2.jpg" alt="Aura Sky"> <!-- Uprav si název obrázku -->
+                    <div class="product-image-bg product-image-bg2">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Sky"> <!-- Uprav si název obrázku -->
                     </div>
                     <h3>Aura Sky (Světle modrá)</h3>
                     <div class="product-price">14000 Kč</div>
@@ -190,8 +201,8 @@
 
                 <!-- 8. Houpačka -->
                 <div class="product-card" data-price="18000">
-                    <div class="product-image-bg">
-                        <img src="img/7.jpg" alt="Aura Stone"> <!-- Uprav si název obrázku -->
+                    <div class="product-image-bg product-image-bg2">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Stone"> <!-- Uprav si název obrázku -->
                     </div>
                     <h3>Aura Stone (Šedá)</h3>
                     <div class="product-price">18000 Kč</div>
@@ -200,8 +211,8 @@
 
                 <!-- 9. Houpačka -->
                 <div class="product-card" data-price="17000">
-                    <div class="product-image-bg">
-                        <img src="img/8.jpg" alt="Aura Night"> <!-- Uprav si název obrázku -->
+                    <div class="product-image-bg product-image-bg2">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Night"> <!-- Uprav si název obrázku -->
                     </div>
                     <h3>Aura Night (Antracit)</h3>
                     <div class="product-price">17000 Kč</div>
@@ -210,14 +221,14 @@
             </div>
 
 
-            <h1 class="product-title">Exteriér</h1>
+            <h2 class="product-title">Exteriér</h2>
             <div class="products-grid">
                 
                 <!-- 1. Houpačka v exteriéru -->
                 <div class="product-card" data-price="15000">
                     <div class="product-image-bg product-image-bg-exterier1">
                         <!-- KLASICKÝ OBRÁZEK JAKO V KOLEKCI -->
-                        <img src="img/alex/houpacky/9 - Mandaly na tmavém podkladu.jpg" alt="Venkovní závěsná textilní houpačka na zahradu, Nepromokavé závěsné křeslo na terasu z látky Alex, Zahradní látková houpačka s polštářem a rozpěrou">
+                        <img src="img/alex/houpacky/zavesne-kreslo-cerny-podklad.jpg" alt="Venkovní závěsné houpací křeslo Alex z nepromokavé látky – zahradní houpačka na terasu">
                     </div>
                     <h3>Alex</h3>
                     <div class="product-price">15000 Kč</div>
@@ -228,7 +239,7 @@
                 <div class="product-card" data-price="10000">
                     <div class="product-image-bg">
                         <!-- KLASICKÝ OBRÁZEK JAKO V KOLEKCI -->
-                        <img src="img/8.jpg" alt="Aura Night (Antracit)">
+                        <img src="img/zatim-nedostupny.jpg" alt="Aura Night (Antracit)">
                     </div>
                     <h3>Aura Night (Antracit)</h3>
                     <div class="product-price">10000 Kč</div>
@@ -238,221 +249,7 @@
             </div>
     </section>
 </main>
-
-    <!-- KOLEKCE -->
-    <!-- KOLEKCE -->
-<div id="page-collection" class="page-section container">
-    <h1 class="section-title">Naše Kolekce</h1>
-    <p class="section-subtitle">Vyberte si ideální harmonii a barevný odstín pro váš interiér i zahradu.</p>
-    <h1 class="product-title"> interiér</h1>
-        <!-- PANEL PRO FILTROVÁNÍ A ŘAZENÍ CEN (Vlož nad products-grid) -->
-    <div class="filter-sort-bar">
-    <div class="sort-group">
-        <label for="coll-price-sort">Seřadit produkty:</label>
-        <select id="coll-price-sort" onchange="sortProducts(this)">
-            <option value="default">Doporučujeme</option>
-            <option value="asc">Od nejlevnějšího</option>
-            <option value="desc">Od nejdražšího</option>
-        </select>
-    </div> <!-- První div zavírá .sort-group -->
-</div> <!-- DRUHÝ DIV ZAVÍRÁ .filter-sort-bar -> TENTO TI TAM NEJSPÍŠ CHYBÍ! -->
-
-
-    <div class="products-grid">
-        
-        <!-- PRVNÍ ŘADA -->
-        <!-- 1. Houpačka -->
-        <div class="product-card" data-price="13000">
-            <div class="product-image-bg">
-                <img src="img/Backus/houpacky/rezava.jpg" alt="Závěsná textilní houpačka do bytu, Závěsné houpací křeslo z látky Backus, Látková houpačka s polštářem a dřevěnou rozpěrou">
-            </div>
-            <h3>Backus</h3>
-            <div class="product-price">13000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- 2. Houpačka -->
-        <div class="product-card" data-price="12000">
-            <div class="product-image-bg product-image-bg2">
-                <img src="img/sanna/sanna-cervenovinova.jpg" alt="Aura Moss">
-            </div>
-            <h3>Sanna</h3>
-            <div class="product-price">12000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- 3. Houpačka -->
-        <div class="product-card" data-price="18000">
-            <div class="product-image-bg">
-                <img src="img/hexagon/houpacky/béžová.jpg" alt="Prošívaná závěsná textilní houpačka se vzorem hexagonů, Sametové závěsné houpací křeslo do bytu, Látková prošívaná houpačka s polštářem a rozpěrou">
-            </div>
-            <h3>Hexagon</h3>
-            <div class="product-price">18000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-        
-        <!-- DRUHÁ ŘADA (Nové karty) -->
-        <!-- 4. Houpačka -->
-        <div class="product-card" data-price="19000">
-            <div class="product-image-bg">
-                <img src="img/2.jpg" alt="Aura Sky"> <!-- Uprav si název obrázku -->
-            </div>
-            <h3>Aura Sky (Světle modrá)</h3>
-            <div class="product-price">19000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- 5. Houpačka -->
-        <div class="product-card" data-price="11000">
-            <div class="product-image-bg">
-                <img src="img/7.jpg" alt="Aura Stone"> <!-- Uprav si název obrázku -->
-            </div>
-            <h3>Aura Stone (Šedá)</h3>
-            <div class="product-price">11000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- 6. Houpačka -->
-        <div class="product-card" data-price="17000">
-            <div class="product-image-bg">
-                <img src="img/8.jpg" alt="Aura Night"> <!-- Uprav si název obrázku -->
-            </div>
-            <h3>Aura Night (Antracit)</h3>
-            <div class="product-price">17000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- TŘETÍ ŘADA (Nové karty) -->
-        <!-- 7. Houpačka -->
-        <div class="product-card" data-price="15000">
-            <div class="product-image-bg">
-                <img src="img/2.jpg" alt="Aura Sky"> <!-- Uprav si název obrázku -->
-            </div>
-            <h3>Aura Sky (Světle modrá)</h3>
-            <div class="product-price">15000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- 8. Houpačka -->
-        <div class="product-card" data-price="16000">
-            <div class="product-image-bg">
-                <img src="img/7.jpg" alt="Aura Stone"> <!-- Uprav si název obrázku -->
-            </div>
-            <h3>Aura Stone (Šedá)</h3>
-            <div class="product-price">16000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-        <!-- 9. Houpačka -->
-        <div class="product-card" data-price="10000">
-            <div class="product-image-bg">
-                <img src="img/8.jpg" alt="Aura Night"> <!-- Uprav si název obrázku -->
-            </div>
-            <h3>Aura Night (Antracit)</h3>
-            <div class="product-price">10000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-    </div>
-
-
-    <h1 class="product-title">Exteriér</h1>
-    <div class="products-grid">
     
-    <!-- 1. Houpačka v exteriéru -->
-        <div class="product-card" data-price="14000">
-            <!-- ZMĚNA: Obrázek je vložen jako background-image přímo na pozadí boxu -->
-            <div class="product-image-bg product-image-bg-exterier1">
-                <img src="img/alex/houpacky/9 - Mandaly na tmavém podkladu.jpg" alt="">
-            </div>
-            <h3>Alex</h3>
-            <div class="product-price">14000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-    <!-- 2. Houpačka v exteriéru -->
-        <div class="product-card product-card2" data-price="18000">
-            <!-- ZMĚNA: Obrázek je vložen jako background-image přímo na pozadí boxu -->
-            <div class="product-image-bg">
-                <img src="img/5.jpg" alt="">
-            </div>
-            <h3>Aura Night (Antracit)</h3>
-            <div class="product-price">18000 Kč</div>
-            <button class="buy-button">Více Informací</button>
-        </div>
-
-    </div>
-</div>
-    <!-- UDRŽITELNOST -->
-    <div id="page-sustainability" class="page-section container">
-        <h1 class="section-title">Udržitelnost v srdci</h1>
-        <p class="section-subtitle">Jak vznikají křesla, která respektují přírodu i vaše pohodlí.</p>
-        
-        <div class="sustainability-layout">
-            <div class="sustainability-text">
-                <h2>Látky, které dýchají</h2>
-                <p>Naše závěsná křesla šijeme výhradně z certifikovaných a recyklovaných materiálů, které mají minimální ekologickou stopu, ale maximální odolnost proti oděru a zašpinění.</p>
-                
-                <h2>Ručně opracované dřevo</h2>
-                <p>Každá rozpěrná tyč je originál. Využíváme dřevo z lokálních, udržitelně obhospodařovaných lesů s certifikací FSC.</p>
-
-                <h2>Etická lokální výroba</h2>
-                <p>Neprodukujeme věci na běžícím pásu na druhém konci světa. Celý proces od návrhu provádíme lokálně za férových podmínek.</p>
-            </div>
-            <div class="sustainability-image">
-                <img src="img/1.jpg" alt="Přírodní materiály">
-            </div>
-        </div>
-    </div>
-
-    <!-- KONTAKT -->
-    <div id="page-contact" class="page-section container">
-        <div class="contact-layout">
-            <div class="contact-info">
-                <h2>Napište nám</h2>
-                <p>Máte dotaz k nosnosti, instalaci do stropu nebo zakázkovým barvám? Rádi vám se vším poradíme.</p>
-                
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <div class="contact-item-icon">📍</div>
-                        <div><strong>Adresa:</strong> Kutná Hora</div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-item-icon">✉️</div>
-                        <div><strong>E-mail:</strong> B-love@seznam.cz</div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-item-icon">📞</div>
-                        <div><strong>Telefon:</strong> +420 608 520 875</div>
-                    </div>
-                </div>
-            </div>
-
-            <div>
-                <form class="contact-form" action="https://formspree.io/f/mjyyppgo" method="post" autocomplete="off">
-                    <div class="form-group">
-                        <label for="name">Jméno a příjmení</label>
-                        <input type="text" id="name" name="name" required placeholder="Jan Novák">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" placeholder="jan.novak@email.cz">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Vaše zpráva</label>
-                        <textarea id="message" name="message" rows="5" required placeholder="Jak vám můžeme pomoci?"></textarea>
-                    </div>
-
-                    <button type="submit" class="buy-button" style="padding: 12px 30px; border-radius: 15px;">Odeslat zprávu</button>
-                </form>
-            </div>
-        </div>
-    </div>
-
-    <footer>
-        <p>&copy; 2026 AURA Houpačky. Všechna práva vyhrazena. | Vyrobeno s láskou k čistému designu.</p>
-    </footer>
-     
-
 <!-- CELOSTRÁNKOVÝ DETAIL PRODUKTU (FULLSCREEN) -->
 <div id="product-modal" class="modal-overlay">
     <div class="modal-container fullscreen-mode">
