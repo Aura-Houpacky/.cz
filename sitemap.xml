@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://www.vas-web.cz/</loc>
+    <loc>https:https://aura-houpacky.github.io/.cz/index.html</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://vas-web.cz</loc>
+    <loc>https://aura-houpacky.github.io/.cz/kolekce.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vas-web.cz</loc>
+    <loc>https://aura-houpacky.github.io/.cz/udrzitelnost.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://vas-web.cz</loc>
+    <loc>https://aura-houpacky.github.io/.cz/kontakt.html</loc>
     <priority>0.6</priority>
   </url>
 </urlset>
