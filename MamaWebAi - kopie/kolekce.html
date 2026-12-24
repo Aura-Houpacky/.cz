@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolekce závěsných křesel a houpaček – Interiér i Exteriér | AURA</title>
+    <meta name="description" content="Prohlédněte si celou kolekci ručně šitých látkových houpaček a závěsných křesel AURA. Sametové modely Backus a Hexagon do bytu i nepromokavé houpačky Alex na zahradu.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SPOLEČNÁ NAVIGACE (Aktivní je Kolekce) -->
+    <header>
+        <a href="index.html" class="logo" style="text-decoration: none;">Aura Houpačky</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="kolekce.html" class="active">Kolekce</a></li>
+                <li><a href="udrzitelnost.html">Udržitelnost</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- OBSAH STRÁNKY KOLEKCE (Všimni si třídy active, aby byla hned vidět) -->
+    <main id="page-collection" class="page-section container active">
+        <h1 class="section-title">Naše Kolekce</h1>
+        <p class="section-subtitle">Vyberte si ideální harmonii, látku a barevný odstín pro váš interiér i zahradu.</p>
+        
+        <h2 class="product-title">Interiér</h2>
+        
+        <!-- PANEL PRO ŘAZENÍ PODLE CENY -->
+        <div class="filter-sort-bar">
+            <div class="sort-group">
+                <label for="coll-price-sort">Seřadit produkty:</label>
+                <select id="coll-price-sort" onchange="sortProducts(this)">
+                    <option value="default">Doporučujeme</option>
+                    <option value="asc">Od nejlevnějšího</option>
+                    <option value="desc">Od nejdražšího</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- MŘÍŽKA INTERIÉROVÝCH PRODUKTŮ -->
+        <div class="products-grid">
+            <!-- Řada Backus -->
+            <div class="product-card" data-price="13000">
+                <div class="product-image-bg"><img src="img/Backus/houpacky/rezava.jpg" alt="Backus Béžovo-hnědá"></div>
+                <h3>Backus</h3>
+                <div class="product-price">13 000 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="13000">
+                <div class="product-image-bg product-image-bg2">
+                    <img src="img/sanna/houpacky/zavesne-kreslo-cerveno-vinova.jpg" alt="Backus Zelená">
+                </div>
+                <h3>Sanna</h3>
+                <div class="product-price">13 000 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="13000">
+                <div class="product-image-bg">
+                    <img src="img/hexagon/houpacky/houpacka-modra.jpg" alt="Backus Rezavá">
+                </div>
+                <h3>Hexagon</h3>
+                <div class="product-price">13 000 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="13000">
+                <div class="product-image-bg product-image-bg2"><img src="img/zatim-nedostupny.jpg" alt="Backus Šedá"></div>
+                <h3>Backus (Šedá)</h3>
+                <div class="product-price">13 000 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+
+            <!-- Řada Alex (Vzorované) -->
+            <div class="product-card" data-price="14500">
+                <div class="product-image-bg product-image-bg2"><img src="img/zatim-nedostupny.jpg" alt="Alex Léčivé bodláky"></div>
+                <h3>Alex (Léčivé bodláky)</h3>
+                <div class="product-price">14 500 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="14500">
+                <div class="product-image-bg product-image-bg2"><img src="img/zatim-nedostupny.jpg" alt="Alex Eukalyptus"></div>
+                <h3>Alex (Eukalyptus)</h3>
+                <div class="product-price">14 500 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="14500">
+                <div class="product-image-bg product-image-bg2"><img src="img/zatim-nedostupny.jpg" alt="Alex Mandaly"></div>
+                <h3>Alex (Mandaly)</h3>
+                <div class="product-price">14 500 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <!-- Řada Sanna -->
+            <div class="product-card" data-price="13500">
+                <div class="product-image-bg product-image-bg2"><img src="img/zatim-nedostupny.jpg" alt="Sanna Bílo-béžová"></div>
+                <h3>Sanna (Bílo-béžová)</h3>
+                <div class="product-price">13 500 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="13500">
+                <div class="product-image-bg product-image-bg2"><img src="img/zatim-nedostupny.jpg" alt="Sanna Červeno-vínová"></div>
+                <h3>Sanna (Červeno-vínová)</h3>
+                <div class="product-price">13 500 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+        </div> <!-- Konec interiérové mřížky -->
+
+        <!-- EXTERIÉROVÁ ŘADA (HEXAGON) -->
+        <h2 class="product-title">Exteriér</h2>
+        <div class="products-grid">
+            <div class="product-card" data-price="15000">
+                <div class="product-image-bg product-image-bg-exterier1">
+                    <img src="img/alex/houpacky/zavesne-kreslo-cerny-podklad.jpg" alt="Hexagon Béžová">
+                </div>
+                <h3>Alex</h3>
+                <div class="product-price">15 000 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+            <div class="product-card" data-price="15000">
+                <div class="product-image-bg"><img src="img/zatim-nedostupny.jpg" alt="Hexagon Zelená"></div>
+                <h3>Hexagon (Zelená)</h3>
+                <div class="product-price">15 000 Kč</div>
+                <button class="buy-button">Více Informací</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- CELOSTRÁNKOVÝ DETAIL PRODUKTU S PŘEDOBJEDNÁVKOU -->
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-container fullscreen-mode">
+            <button class="modal-close" onclick="closeProductModal()">← Zpět do kolekce</button>
+            
+            <div class="modal-layout">
+                <div class="modal-info-side">
+                    <span class="modal-category" id="modal-category">Kolekce Interiér</span>
+                    <h2 class="modal-title" id="modal-title">Název houpačky</h2>
+                    
+                    <div class="modal-price-row">
+                        <div class="modal-price" id="modal-price">13 000 Kč</div>
+                        <button type="button" class="buy-button" onclick="scrollToPreorder()">Předobjednat na únor</button>
+                    </div>
+
+                    <!-- Mobilní výběr odstínů nahoře -->
+                    <div class="color-selector-wrapper mobile-only">
+                        <strong>Vyberte odstín:</strong>
+                        <div class="color-dots" id="modal-color-dots-top">
+                            <span class="color-dot" style="background-color: #d2c5b4;" data-img="img/Backus/houpacky/bezHneda.jpg" data-color="Béžovo-hnědá"></span>
+                            <span class="color-dot" style="background-color: #5c6b5d;" data-img="img/Backus/houpacky/zelena.jpg" data-color="Zelená"></span>
+                            <span class="color-dot" style="background-color: #a85a3a;" data-img="img/Backus/houpacky/rezava.jpg" data-color="Rezavá"></span>
+                            <span class="color-dot" style="background-color: #8c8c8c;" data-img="img/Backus/houpacky/seda.jpg" data-color="Šedá"></span>
+                        </div>
+                    </div>
+
+                    <div class="product-description-box">
+                        <h3>O produktu</h3>
+                        <p id="modal-description" class="collapsed">Popisek houpačky...</p>
+                        <button type="button" id="read-more-btn" class="read-more-btn" onclick="toggleDescription()">Číst více</button>
+                    </div>
+
+                    <div class="product-specs">
+                        <div class="spec-item"><strong>Materiál látky:</strong> <span id="modal-material">100% Organická bavlna</span></div>
+                        <div class="spec-item"><strong>Konstrukce:</strong> <span>Masivní dřevěná rozpěra (100 cm)</span></div>
+                        <div class="spec-item"><strong>Nosnost:</strong> <span>Testováno do 140 kg</span></div>
+                    </div>
+
+                    <!-- Hlavní výběr odstínů -->
+                    <div class="color-selector-wrapper">
+                        <strong>Vyberte odstín:</strong>
+                        <div class="color-dots" id="modal-color-dots">
+                            <span class="color-dot" style="background-color: #d2c5b4;" data-img="img/Backus/houpacky/bezHneda.jpg" data-color="Béžovo-hnědá"></span>
+                            <span class="color-dot" style="background-color: #5c6b5d;" data-img="img/Backus/houpacky/zelena.jpg" data-color="Zelená"></span>
+                            <span class="color-dot" style="background-color: #a85a3a;" data-img="img/Backus/houpacky/rezava.jpg" data-color="Rezavá"></span>
+                            <span class="color-dot" style="background-color: #8c8c8c;" data-img="img/Backus/houpacky/seda.jpg" data-color="Šedá"></span>
+                        </div>
+                    </div>
+
+                    <!-- Mobilní druhý obrázek nad formulářem -->
+                    <div class="mobile-bottom-image-wrapper mobile-only">
+                        <img id="modal-image-bottom" src="" alt="Náhled vybraného odstínu">
+                    </div>
+                </div>
+
+                <div class="modal-image-side">
+                    <div class="modal-image-wrapper">
+                        <img id="modal-image" src="" alt="Detail produktu">
+                    </div>
+                </div>
+            </div>
+
+            <!-- FORMULÁŘ PŘEDOBJEDNÁVKY -->
+            <div class="preorder-box" id="preorder-section">
+                <h3>Předobjednat na únor</h3>
+                <p class="preorder-note">Zarezervujte si tento model nezávazně. Ozveme se vám s potvrzením.</p>
+
+                <form id="preorder-form" class="preorder-form" action="https://formspree.io" method="POST" onsubmit="return validatePreorderForm()">
+                    <input type="hidden" id="order-product-name" name="Produkt" value="">
+                    <input type="hidden" id="order-product-price" name="Cena_za_kus" value="">
+                    <input type="hidden" id="order-total-price" name="Celkova_cena" value="">
+
+                    <div class="form-group">
+                        <label for="preorder-qty" style="font-weight: 600; color: #4a5d4e; font-size: 0.9rem;">Počet kusů:</label>
+                        <input type="number" id="preorder-qty" name="Pocet_kusu" value="1" min="1" max="20" required oninput="updatePreorderTotal()">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="preorder-name" name="Jmeno" required placeholder="Vaše jméno a příjmení">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="preorder-email" name="Email" required placeholder="Váš e-mail">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="preorder-phone" name="Telefon" required placeholder="Telefonní číslo (+420...)">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="preorder-address" name="Adresa" required placeholder="Dodací adresa (Ulice, Město, PSČ)">
+                    </div>
+
+                    <div style="font-weight: bold; color: #4a5d4e; font-size: 1.1rem; margin: 5px 0;">
+                        Celkem k úhradě: <span id="preorder-total-display">0 Kč</span>
+                    </div>
+
+                    <button type="submit" id="preorder-submit-btn" class="buy-button modal-buy-btn" style="width: 100%; margin-top: 5px;">
+                        Předobjednat na únor
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AURA Houpačky. Všechna práva vyhrazena.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
