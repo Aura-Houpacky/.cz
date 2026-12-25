@@ -556,3 +556,58 @@ async function sendPreorderBackground(event) {
 
     return false;
 }
+
+// ==========================================================================
+// UNIVERZÁLNÍ ODESÍLÁNÍ VŠECH FORMULÁŘŮ NA POZADÍ (BEZ PŘESMĚROVÁNÍ)
+// ==========================================================================
+document.addEventListener("DOMContentLoaded", () => {
+    // Najde všechny formuláře na aktuální stránce (předobjednávku i kontakt)
+    const allForms = document.querySelectorAll('.preorder-form, .contact-form');
+
+    allForms.forEach(form => {
+        form.addEventListener('submit', async function(event) {
+            event.preventDefault(); // Zastaví přesměrování na stránku Formspree na VŠECH stránkách!
+
+            // Pokud jde o předobjednávku, spustí nejdříve tvou kontrolu adresy, telefonu a e-mailu
+            if (form.classList.contains('preorder-form') && typeof validatePreorderForm === 'function') {
+                if (!validatePreorderForm()) return;
+            }
+
+            const btn = form.querySelector('button[type="submit"]');
+            const originalText = btn ? btn.innerText : 'Odeslat';
+            if (btn) {
+                btn.disabled = true;
+                btn.innerText = 'Odesílám...';
+            }
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    alert('Děkujeme! Vaše zpráva / předobjednávka byla úspěšně odeslána.');
+                    form.reset(); // Vymaže kolonky
+                    
+                    // Pokud šlo o předobjednávku, přepočítá cenu na 1 kus a zavře detail produktu
+                    if (form.classList.contains('preorder-form')) {
+                        if (typeof updatePreorderTotal === 'function') updatePreorderTotal();
+                        if (typeof closeProductModal === 'function') closeProductModal();
+                    }
+                } else {
+                    alert('Omlouváme se, Formspree odmítlo požadavek. Zkuste to prosím znovu.');
+                }
+            } catch (error) {
+                alert('Chyba připojení. Zkontrolujte prosím připojení k internetu.');
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerText = originalText;
+                }
+            }
+        });
+    });
+});
+
