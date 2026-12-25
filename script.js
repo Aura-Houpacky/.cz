@@ -518,3 +518,41 @@ function toggleDescription() {
         btn.innerText = 'Číst více';
     }
 }
+
+async function sendPreorderBackground(event) {
+    event.preventDefault(); // Zastaví přesměrování na stránku Formspree
+
+    // Spustí tvou stávající kontrolu adresy, telefonu a e-mailu
+    if (!validatePreorderForm()) return false;
+
+    const form = event.target;
+    const btn = document.getElementById('preorder-submit-btn');
+    const originalText = btn.innerText;
+    
+    btn.disabled = true;
+    btn.innerText = 'Odesílám...';
+
+    try {
+        const response = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+            alert('Děkujeme! Vaše předobjednávka na únor byla úspěšně odeslána.');
+            form.reset(); // Vyčistí políčka formuláře
+            updatePreorderTotal(); // Vrátí cenu zpět na 1 kus
+            closeProductModal(); // Zavře okno produktu
+        } else {
+            alert('Omlouváme se, při odesílání nastala chyba. Zkuste to prosím znovu.');
+        }
+    } catch (error) {
+        alert('Chyba připojení. Zkontrolujte internet nebo zkuste web otevřít přes GitHub.');
+    } finally {
+        btn.disabled = false;
+        btn.innerText = originalText;
+    }
+
+    return false;
+}
